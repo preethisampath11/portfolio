@@ -31,10 +31,10 @@
   body.dark-mode .skill-cat{background:#1a1a1a!important}
   body.dark-mode .skill-cat h4{color:#fff!important}
   html{scroll-behavior:smooth}
-  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;padding-top:65px}
 
   /* NAV */
-  nav{position:sticky;top:0;z-index:99;background:rgba(255,253,249,0.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(216,90,48,0.1);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:65px;box-shadow:0 2px 20px rgba(0,0,0,.03);transition:all .3s}
+  nav{position:fixed;top:0;left:0;right:0;z-index:99;background:rgba(255,253,249,0.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(216,90,48,0.1);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:65px;box-shadow:0 2px 20px rgba(0,0,0,.03);transition:all .3s}
   .nav-logo{font-size:1.3rem;font-weight:800;background:linear-gradient(135deg,var(--coral),var(--amber));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-1px}
   .nav-right{display:flex;align-items:center;gap:1.5rem}
   .nav-links{display:flex;gap:2rem;list-style:none}
@@ -114,7 +114,7 @@
   .timeline-item:nth-child(odd) .timeline-content{margin-left:0;margin-right:51%;text-align:right}
   .timeline-item:nth-child(even) .timeline-content{margin-left:51%;margin-right:0;text-align:left}
   .timeline-marker{position:absolute;left:50%;top:0;transform:translateX(-50%);width:20px;height:20px;background:var(--coral);border:4px solid #fff;border-radius:50%;z-index:10}
-  .timeline-date{position:absolute;left:50%;top:30px;transform:translateX(-50%);font-size:.72rem;font-weight:700;color:var(--coral);background:#fff;padding:2px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.08);z-index:9}
+  .timeline-date{position:absolute;left:50%;top:-22px;transform:translateX(-50%);font-size:.72rem;font-weight:700;color:var(--coral);background:#fff;padding:2px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.08);z-index:12}
   .timeline-content{background:#fff;border-radius:16px;padding:2rem;box-shadow:0 4px 20px rgba(0,0,0,.08);transition:all .3s}
   .timeline-content:hover{box-shadow:0 8px 30px rgba(0,0,0,.12);transform:translateY(-4px)}
   .timeline-content{position:relative;cursor:pointer}
@@ -130,8 +130,27 @@
   @media(max-width:768px){
     .timeline::before{left:20px}
     .timeline-marker{left:20px}
-    .timeline-date{left:20px;transform:translateX(0);top:30px}
+    .timeline-date{left:20px;transform:translateX(0);top:-22px}
     .timeline-item:nth-child(odd) .timeline-content,.timeline-item:nth-child(even) .timeline-content{margin-left:60px;margin-right:0;text-align:left}
+  }
+
+  @media(max-width:900px){
+    nav{height:60px;padding:0 1rem}
+    body{padding-top:60px}
+    .nav-right{gap:.75rem}
+    .nav-links{gap:1rem}
+    .nav-links a{font-size:.82rem}
+  }
+
+  @media(max-width:680px){
+    nav{padding:.5rem 1rem;height:auto;min-height:58px;align-items:flex-start}
+    body{padding-top:78px}
+    .nav-right{width:100%;justify-content:space-between;align-items:flex-start}
+    .nav-links{gap:.7rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding-bottom:.2rem}
+    .nav-links::-webkit-scrollbar{display:none}
+    .dark-toggle{width:34px;height:34px;font-size:.85rem}
+    .hero{padding:4.5rem 1rem}
+    section{padding:4.5rem 1rem}
   }
 
   /* PROJECTS */
@@ -550,9 +569,9 @@
     <p class="contact-email" style="margin-top:1.5rem">preethisampath123d@gmail.com</p>
     <div class="contact-links">
       <a href="mailto:preethisampath123d@gmail.com" class="contact-btn">Email</a>
-      <a href="https://github.com/preethisampath" target="_blank" class="contact-btn">GitHub</a>
-      <a href="https://linkedin.com/in/preethisampath" target="_blank" class="contact-btn">LinkedIn</a>
-      <a href="https://leetcode.com/preethisampath" target="_blank" class="contact-btn">LeetCode</a>
+      <a href="https://github.com/preethisampath11" target="_blank" class="contact-btn">GitHub</a>
+      <a href="www.linkedin.com/in/preethi-sampath-071707288" target="_blank" class="contact-btn">LinkedIn</a>
+      <a href="https://leetcode.com/u/preethisampath/" target="_blank" class="contact-btn">LeetCode</a>
       <a href="https://www.skills.google/public_profiles/75829109-f06f-46b9-b2c7-bba38e61dc00" target="_blank" class="contact-btn">Google Cloud</a>
     </div>
   </div>
